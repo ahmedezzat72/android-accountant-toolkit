@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compose draws the real UI; this only sets the window backdrop. -->
+    <style name="Theme.AccountantToolkit" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FAF6EE</item>
+        <item name="android:statusBarColor">#0E5A46</item>
+        <item name="android:navigationBarColor">#FAF6EE</item>
+    </style>
+</resources>
